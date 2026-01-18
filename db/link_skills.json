@@ -1,0 +1,1606 @@
+{
+    "LS-000001": {
+        "name": "High Compatibility",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000002": {
+        "name": "Courage",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 10
+        }
+    },
+    "LS-000003": {
+        "name": "The Students",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 30
+        }
+    },
+    "LS-000004": {
+        "name": "The Innocents",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 15
+        }
+    },
+    "LS-000005": {
+        "name": "Crane School",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000006": {
+        "name": "Demonic Ways",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000007": {
+        "name": "Demonic Power",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 20
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000008": {
+        "name": "Brainiacs",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 15
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 15
+                }
+            ]
+        }
+    },
+    "LS-000009": {
+        "name": "Golden Warrior",
+        "effect": {
+            "type": "LowerEnemyDef",
+            "defense": 10,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000010": {
+        "name": "Money Money Money",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 20
+        }
+    },
+    "LS-000011": {
+        "name": "Evil Autocrats",
+        "effect": {
+            "type": "LowerEnemyDef",
+            "defense": 20,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000012": {
+        "name": "Flee",
+        "effect": {
+            "type": "RaiseEvasion",
+            "amount": 10,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000013": {
+        "name": "Telekinesis",
+        "effect": {
+            "type": "LowerEnemyDef",
+            "defense": 20,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000014": {
+        "name": "More Than Meets the Eye",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000015": {
+        "name": "Hero",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 25
+        }
+    },
+    "LS-000016": {
+        "name": "Supreme Warrior",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 10
+        }
+    },
+    "LS-000017": {
+        "name": "Gentleman",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 10
+        }
+    },
+    "LS-000018": {
+        "name": "Brutal Beatdown",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 15
+        }
+    },
+    "LS-000019": {
+        "name": "Messenger from the Future",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 10
+        }
+    },
+    "LS-000020": {
+        "name": "World Tournament Reborn",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000021": {
+        "name": "New",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 20
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 20
+                }
+            ]
+        }
+    },
+    "LS-000022": {
+        "name": "Saiyan Warrior Race",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 10
+        }
+    },
+    "LS-000023": {
+        "name": "All in the Family",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 20
+        }
+    },
+    "LS-000024": {
+        "name": "Telepathy",
+        "effect": {
+            "type": "RaiseCritical",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000025": {
+        "name": "Respect",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000026": {
+        "name": "Prodigies",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 15
+        }
+    },
+    "LS-000027": {
+        "name": "World Tournament Champion",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 10
+        }
+    },
+    "LS-000028": {
+        "name": "Metamorphosis",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseHP",
+                    "amount": 5
+                },
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000029": {
+        "name": "Super Saiyan",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 15
+        }
+    },
+    "LS-000030": {
+        "name": "Experienced Fighters",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 15
+        }
+    },
+    "LS-000031": {
+        "name": "Twin Terrors",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                },
+                {
+                    "type": "RaiseCritical",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000032": {
+        "name": "Coward",
+        "effect": {
+            "type": "RaiseCritical",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000033": {
+        "name": "Attack of the Clones",
+        "effect": {
+            "type": "RaiseEvasion",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000034": {
+        "name": "The Saiyan Lineage",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                }
+            ]
+        }
+    },
+    "LS-000035": {
+        "name": "Android Assault",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 20
+        }
+    },
+    "LS-000036": {
+        "name": "Turtle School",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 20
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 20
+                }
+            ]
+        }
+    },
+    "LS-000037": {
+        "name": "Solid Support",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "LowerEnemyDef",
+                    "defense": 20,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000038": {
+        "name": "Mechanical Menaces",
+        "effect": {
+            "type": "RaiseDamageReduction",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000039": {
+        "name": "Cold Judgment",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 25
+        }
+    },
+    "LS-000040": {
+        "name": "Royal Lineage",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 5
+        }
+    },
+    "LS-000041": {
+        "name": "The Ginyu Force",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 25
+                },
+                {
+                    "type": "RaiseCritical",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000042": {
+        "name": "Infighter",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 15
+                },
+                {
+                    "type": "LowerEnemyDef",
+                    "defense": 15,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000043": {
+        "name": "Frieza's Minion",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 20
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000044": {
+        "name": "Champion's Strength",
+        "effect": {
+            "type": "RaiseDamageReduction",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000045": {
+        "name": "Z Fighters",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000046": {
+        "name": "Dodon Ray",
+        "effect": {
+            "type": "With",
+            "event_type": "super_attacks_performed",
+            "effect": {
+                "type": "RaiseAtkPost",
+                "atk": 15,
+                "increment": 0,
+                "maximum": 999
+            },
+            "reset_flag": false,
+            "max_triggers": 1
+        }
+    },
+    "LS-000047": {
+        "name": "Kamehameha",
+        "effect": {
+            "type": "With",
+            "event_type": "super_attacks_performed",
+            "effect": {
+                "type": "RaiseAtkPost",
+                "atk": 10,
+                "increment": 0,
+                "maximum": 999
+            },
+            "reset_flag": false,
+            "max_triggers": 1
+        }
+    },
+    "LS-000048": {
+        "name": "Namekians",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseHP",
+                    "amount": 7
+                },
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                }
+            ]
+        }
+    },
+    "LS-000049": {
+        "name": "Berserker",
+        "effect": {
+            "type": "Condition",
+            "condition": {
+                "type": "HPCondition",
+                "op": "<",
+                "value": 50
+            },
+            "effect": {
+                "type": "RaiseAtkLinks",
+                "atk": 30
+            }
+        }
+    },
+    "LS-000050": {
+        "name": "Big Bad Bosses",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 25
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 25
+                }
+            ]
+        }
+    },
+    "LS-000051": {
+        "name": "Frieza's Army",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 20
+                }
+            ]
+        }
+    },
+    "LS-000052": {
+        "name": "Tough as Nails",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 20
+                },
+                {
+                    "type": "RaiseDamageReduction",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000053": {
+        "name": "Speedy Retribution",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 15
+                },
+                {
+                    "type": "RaiseEvasion",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000054": {
+        "name": "Tag Team of Terror",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000055": {
+        "name": "RR Army",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000056": {
+        "name": "Gaze of Respect",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000057": {
+        "name": "Bombardment",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000058": {
+        "name": "Over 9000",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000059": {
+        "name": "Universe\u2019s Most Malevolent",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000060": {
+        "name": "Shocking Speed",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 5
+        }
+    },
+    "LS-000061": {
+        "name": "Family Ties",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 10
+        }
+    },
+    "LS-000062": {
+        "name": "Team Bardock",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000063": {
+        "name": "Saiyan Pride",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000064": {
+        "name": "Battlefield Diva",
+        "effect": {
+            "type": "RaiseEvasion",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000065": {
+        "name": "Revival",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                },
+                {
+                    "type": "RaiseEvasion",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000066": {
+        "name": "Dismal Future",
+        "effect": {
+            "type": "RaiseCritical",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000067": {
+        "name": "Organic Upgrade",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                },
+                {
+                    "type": "RaiseEvasion",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000068": {
+        "name": "Resurrection 'F'",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000069": {
+        "name": "Patrol",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 20
+        }
+    },
+    "LS-000070": {
+        "name": "Warrior Gods",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseAtkPost",
+                    "atk": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000071": {
+        "name": "Super-God Combat",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000072": {
+        "name": "New Frieza Army",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 25
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 25
+                }
+            ]
+        }
+    },
+    "LS-000073": {
+        "name": "Loyalty",
+        "effect": {
+            "type": "RaiseDamageReduction",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000074": {
+        "name": "Unbreakable Bond",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 20
+        }
+    },
+    "LS-000075": {
+        "name": "Galactic Visitor",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 20
+        }
+    },
+    "LS-000076": {
+        "name": "Master of Magic",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 15
+                },
+                {
+                    "type": "LowerEnemyDef",
+                    "defense": 10,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000077": {
+        "name": "Majin Resurrection Plan",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 20
+        }
+    },
+    "LS-000078": {
+        "name": "Connoisseur",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseHP",
+                    "amount": 7
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                }
+            ]
+        }
+    },
+    "LS-000079": {
+        "name": "Godly Power",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 15
+                },
+                {
+                    "type": "RaiseCritical",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000080": {
+        "name": "Energy Absorption",
+        "effect": {
+            "type": "RaiseHP",
+            "defense": 3
+        }
+    },
+    "LS-000081": {
+        "name": "Budding Warrior",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 15
+        }
+    },
+    "LS-000082": {
+        "name": "Majin",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 15
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 15
+                }
+            ]
+        }
+    },
+    "LS-000083": {
+        "name": "Strength in Unity",
+        "effect": {
+            "type": "RaiseHP",
+            "defense": 3
+        }
+    },
+    "LS-000084": {
+        "name": "Strongest Clan in Space",
+        "effect": {
+            "type": "LowerEnemyDef",
+            "defense": 10,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000085": {
+        "name": "Thirst for Conquest",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 15
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 15
+                }
+            ]
+        }
+    },
+    "LS-000086": {
+        "name": "The Hera Clan",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseCritical",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000087": {
+        "name": "Galactic Warriors",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 20
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 20
+                }
+            ]
+        }
+    },
+    "LS-000088": {
+        "name": "Over in a Flash",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 7
+        }
+    },
+    "LS-000089": {
+        "name": "The Incredible Adventure",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 7
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 7
+                }
+            ]
+        }
+    },
+    "LS-000090": {
+        "name": "Cooler's Underling",
+        "effect": {
+            "type": "RaiseCritical",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000091": {
+        "name": "Cooler's Armored Squad",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 25
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 25
+                }
+            ]
+        }
+    },
+    "LS-000092": {
+        "name": "Hero of Justice",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 25
+                },
+                {
+                    "type": "RaiseCritical",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000093": {
+        "name": "Signature Pose",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 7
+        }
+    },
+    "LS-000094": {
+        "name": "GT",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000095": {
+        "name": "Infinite Regeneration",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseHP",
+                    "amount": 3
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000096": {
+        "name": "Prepared for Battle",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                }
+            ]
+        }
+    },
+    "LS-000097": {
+        "name": "Destroyer of the Universe",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 25
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 15
+                }
+            ]
+        }
+    },
+    "LS-000098": {
+        "name": "Team Turles",
+        "effect": {
+            "type": "RaiseCritical",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000099": {
+        "name": "Fortuneteller Baba\u2019s Fighter",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                }
+            ]
+        }
+    },
+    "LS-000100": {
+        "name": "Guidance of the Dragon Balls",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 20
+                },
+                {
+                    "type": "RaiseCritical",
+                    "amount": 7,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000101": {
+        "name": "Power Bestowed by God",
+        "effect": {
+            "type": "With",
+            "event_type": "super_attacks_performed",
+            "effect": {
+                "type": "RaiseAtkPost",
+                "atk": 10,
+                "increment": 0,
+                "maximum": 999
+            },
+            "reset_flag": false,
+            "max_triggers": 1
+        }
+    },
+    "LS-000102": {
+        "name": "Hardened Grudge",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 10
+        }
+    },
+    "LS-000103": {
+        "name": "Auto Regeneration",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseHP",
+                    "amount": 5
+                },
+                {
+                    "type": "RaiseDamageReduction",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000104": {
+        "name": "Fusion",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000105": {
+        "name": "Deficit Boost",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000106": {
+        "name": "Ultimate Lifeform",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseHP",
+                    "amount": 3
+                },
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000107": {
+        "name": "Fierce Battle",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000108": {
+        "name": "Infinite Energy",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                },
+                {
+                    "type": "RaiseCritical",
+                    "amount": 5,
+                    "increment": 0,
+                    "maximum": 999
+                }
+            ]
+        }
+    },
+    "LS-000109": {
+        "name": "Formidable Enemy",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 15
+        }
+    },
+    "LS-000110": {
+        "name": "Fused Fighter",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                }
+            ]
+        }
+    },
+    "LS-000111": {
+        "name": "Fusion Failure",
+        "effect": {
+            "type": "RaiseHP",
+            "defense": 7
+        }
+    },
+    "LS-000112": {
+        "name": "Scientist",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 20
+        }
+    },
+    "LS-000113": {
+        "name": "Hatred of Saiyans",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 10
+        }
+    },
+    "LS-000114": {
+        "name": "Limit-Breaking Form",
+        "effect": {
+            "type": "With",
+            "event_type": "super_attacks_performed",
+            "effect": {
+                "type": "RaiseAtkPost",
+                "atk": 10,
+                "increment": 0,
+                "maximum": 999
+            },
+            "reset_flag": false,
+            "max_triggers": 1
+        }
+    },
+    "LS-000115": {
+        "name": "The First Awakened",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 25
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000116": {
+        "name": "Shattering the Limit",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                }
+            ]
+        }
+    },
+    "LS-000117": {
+        "name": "Nightmare",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 15
+        }
+    },
+    "LS-000118": {
+        "name": "Fear and Faith",
+        "effect": {
+            "type": "LowerEnemyDef",
+            "defense": 10,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000119": {
+        "name": "Xenoverse",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 20
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000120": {
+        "name": "Super Strike",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 25
+        }
+    },
+    "LS-000121": {
+        "name": "Transform",
+        "effect": {
+            "type": "RaiseDefLinks",
+            "defense": 10
+        }
+    },
+    "LS-000122": {
+        "name": "Saiyan Roar",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 25
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000123": {
+        "name": "Legendary Power",
+        "effect": {
+            "type": "With",
+            "event_type": "super_attacks_performed",
+            "effect": {
+                "type": "RaiseAtkPost",
+                "atk": 15,
+                "increment": 0,
+                "maximum": 999
+            },
+            "reset_flag": false,
+            "max_triggers": 1
+        }
+    },
+    "LS-000124": {
+        "name": "Warriors of Universe 6 ",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 6
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 6
+                }
+            ]
+        }
+    },
+    "LS-000125": {
+        "name": "Shadow Dragons",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 20
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 20
+                }
+            ]
+        }
+    },
+    "LS-000126": {
+        "name": "Penguin Village Adventure",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000127": {
+        "name": "Otherworld Warriors",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 20
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000128": {
+        "name": "Tournament of Power",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 7
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 7
+                }
+            ]
+        }
+    },
+    "LS-000129": {
+        "name": "Blazing Battle",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    },
+    "LS-000130": {
+        "name": "Soul vs Soul",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 5
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 5
+                }
+            ]
+        }
+    },
+    "LS-000131": {
+        "name": "Golden Z-Fighter",
+        "effect": {
+            "type": "RaiseCritical",
+            "amount": 5,
+            "increment": 0,
+            "maximum": 999
+        }
+    },
+    "LS-000132": {
+        "name": "Supreme Power",
+        "effect": {
+            "type": "And",
+            "effects": [
+                {
+                    "type": "RaiseAtkLinks",
+                    "atk": 10
+                },
+                {
+                    "type": "RaiseDefLinks",
+                    "defense": 10
+                }
+            ]
+        }
+    },
+    "LS-000133": {
+        "name": "The Wall Standing Tall",
+        "effect": {
+            "type": "RaiseAtkLinks",
+            "atk": 20
+        }
+    }
+}

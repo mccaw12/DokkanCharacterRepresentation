@@ -1,0 +1,1114 @@
+{
+  "PA-000002": {
+    "uid": "U-000020",
+    "initialActions": [
+      {
+        "type": "And",
+        "effects": [
+          {
+            "type": "RaiseAtk",
+            "atk": 154,
+            "increment": 0,
+            "maximum": 999
+          },
+          {
+            "type": "RaiseDef",
+            "defense": 154,
+            "increment": 0,
+            "maximum": 999
+          }
+        ]
+      },
+      {
+        "type": "SuperEffective"
+      },
+      {
+        "type": "Schedule",
+        "effect": {
+          "type": "Additional",
+          "chance": 70
+        }
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "TurnsFromEntry",
+          "op": "<=",
+          "value": 3
+        },
+        "effect": {
+          "type": "ActivateGuard"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "type": "Schedule",
+        "effect": {
+          "type": "AdditionalSuperAttack"
+        }
+      }
+    ],
+    "listeners": [
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "RaiseAtkPost",
+              "atk": 100,
+              "increment": 0,
+              "maximum": 999
+            },
+            {
+              "type": "RaiseDefPost",
+              "defense": 100,
+              "increment": 0,
+              "maximum": 999
+            }
+          ]
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      }
+    ],
+    "decisions": [
+      {
+        "type": "ActiveSkill",
+        "condition": {
+          "type": "TurnsFromEntry",
+          "op": ">=",
+          "value": 4
+        },
+        "effects": {
+          "type": "Transform",
+          "new_id": "U-600021"
+        }
+      }
+    ],
+    "active_skill": {
+      "type": "ActiveSkill",
+      "condition": {
+        "type": "TurnsFromEntry",
+        "op": ">=",
+        "value": 4
+      },
+      "effects": {
+        "type": "Transform",
+        "new_id": "U-600021"
+      }
+    },
+    "finish_skill": null,
+    "transformation": null,
+    "standby_skill": null
+  },
+  "PA-000003": {
+    "uid": "U-600021",
+    "initialActions": [
+      {
+        "type": "And",
+        "effects": [
+          {
+            "type": "RaiseAtk",
+            "atk": 200,
+            "increment": 0,
+            "maximum": 999
+          },
+          {
+            "type": "RaiseDef",
+            "defense": 200,
+            "increment": 0,
+            "maximum": 999
+          }
+        ]
+      },
+      {
+        "type": "SuperEffective"
+      },
+      {
+        "type": "Schedule",
+        "effect": {
+          "type": "AdditionalSuperAttack"
+        }
+      },
+      {
+        "type": "RaiseEvasion",
+        "amount": 70,
+        "increment": 0,
+        "maximum": 999
+      }
+    ],
+    "actions": [
+      {
+        "type": "Schedule",
+        "effect": {
+          "type": "AdditionalSuperAttack"
+        }
+      }
+    ],
+    "listeners": [
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "RaiseAtkPost",
+              "atk": 100,
+              "increment": 0,
+              "maximum": 999
+            },
+            {
+              "type": "RaiseDefPost",
+              "defense": 100,
+              "increment": 0,
+              "maximum": 999
+            }
+          ]
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      },
+      {
+        "type": "With",
+        "event_type": "attacks_evaded",
+        "effect": {
+          "type": "RaiseCritical",
+          "amount": 20,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": false,
+        "max_triggers": 5
+      },
+      {
+        "type": "With",
+        "event_type": "ki_blast_when",
+        "effect": {
+          "type": "Chance",
+          "chance": 70.0,
+          "outcome1": {
+            "type": "And",
+            "effects": [
+              {
+                "type": "Nullify"
+              },
+              {
+                "type": "CounterAttack",
+                "multiplier": "tremendous",
+                "increment": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          "outcome2": null
+        },
+        "reset_flag": true
+      }
+    ],
+    "decisions": [],
+    "active_skill": {
+      "type": "ActiveSkill",
+      "condition": {
+        "type": "TurnsFromEntry",
+        "op": ">",
+        "value": 1
+      },
+      "effects": {
+        "type": "And",
+        "effects": [
+          {
+            "type": "RaiseEvasion",
+            "amount": 100,
+            "increment": 0,
+            "maximum": 999
+          },
+          {
+            "type": "ActiveSkillAttack",
+            "multiplier": "ultimate",
+            "increment": [
+              100,
+              0
+            ],
+            "temporarily": true,
+            "types": "Unarmed"
+          }
+        ]
+      }
+    },
+    "finish_skill": null,
+    "transformation": null,
+    "standby_skill": null
+  },
+  "PA-000004": {
+    "uid": "U-000070",
+    "initialActions": [
+      {
+        "type": "And",
+        "effects": [
+          {
+            "type": "RaiseAtk",
+            "atk": 200,
+            "increment": 0,
+            "maximum": 999
+          },
+          {
+            "type": "RaiseDef",
+            "defense": 200,
+            "increment": 0,
+            "maximum": 999
+          }
+        ]
+      },
+      {
+        "type": "Schedule",
+        "effect": {
+          "type": "Additional",
+          "chance": 77
+        }
+      },
+      {
+        "type": "RaiseDamageReduction",
+        "amount": 50,
+        "increment": 0,
+        "maximum": 999
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "TurnsFromEntry",
+          "op": "<=",
+          "value": 1
+        },
+        "effect": {
+          "type": "ActivateGuard"
+        }
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "AttacksReceivedCondition",
+          "op": ">=",
+          "value": 5
+        },
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "RaiseAtk",
+              "atk": 77,
+              "increment": 0,
+              "maximum": 999
+            },
+            {
+              "type": "RaiseDef",
+              "defense": 77,
+              "increment": 0,
+              "maximum": 999
+            }
+          ]
+        }
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "AllCondition",
+          "conditions": [
+            {
+              "type": "AttacksReceivedCondition",
+              "op": ">=",
+              "value": 5
+            },
+            {
+              "type": "TurnCondition",
+              "op": "<",
+              "value": 7
+            }
+          ]
+        },
+        "effect": {
+          "type": "ActivateGuard"
+        }
+      }
+    ],
+    "actions": [],
+    "listeners": [
+      {
+        "type": "With",
+        "event_type": "when_super_attacking",
+        "effect": {
+          "type": "RaiseCritical",
+          "amount": 50,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": true,
+        "max_triggers": 2
+      },
+      {
+        "type": "With",
+        "event_type": [
+          "attacks_received",
+          "attacks_evaded"
+        ],
+        "effect": {
+          "type": "RaiseDamageReduction",
+          "amount": 10,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": true,
+        "max_triggers": 3
+      },
+      {
+        "type": "With",
+        "event_type": "attacks_performed",
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "RaiseAtkPost",
+              "atk": 30,
+              "increment": 0,
+              "maximum": 999
+            },
+            {
+              "type": "RaiseDefPost",
+              "defense": 30,
+              "increment": 0,
+              "maximum": 999
+            }
+          ]
+        },
+        "reset_flag": false,
+        "max_triggers": 4
+      },
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "RaiseAtkPost",
+              "atk": 77,
+              "increment": 0,
+              "maximum": 999
+            },
+            {
+              "type": "RaiseCritical",
+              "amount": 100,
+              "increment": 0,
+              "maximum": 999
+            }
+          ]
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      }
+    ],
+    "decisions": [],
+    "active_skill": {
+      "type": "ActiveSkill",
+      "condition": {
+        "type": "TurnCondition",
+        "op": ">=",
+        "value": 4
+      },
+      "effects": {
+        "type": "ActiveSkillAttack",
+        "multiplier": "mega-colossal",
+        "increment": [
+          0,
+          0
+        ],
+        "temporarily": true,
+        "types": null
+      }
+    },
+    "finish_skill": null,
+    "transformation": null,
+    "standby_skill": null
+  },
+  "PA-000005": {
+    "uid": "U-000030",
+    "initialActions": [
+      {
+        "type": "ForTurns",
+        "turns": 4,
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "RaiseAtk",
+              "atk": 100,
+              "increment": 0,
+              "maximum": 999
+            },
+            {
+              "type": "RaiseDef",
+              "defense": 100,
+              "increment": 0,
+              "maximum": 999
+            }
+          ]
+        }
+      },
+      {
+        "type": "ForTurns",
+        "turns": 4,
+        "effect": {
+          "type": "Schedule",
+          "effect": {
+            "type": "AdditionalSuperAttack"
+          }
+        }
+      },
+      {
+        "type": "And",
+        "effects": [
+          {
+            "type": "RaiseAtk",
+            "atk": 150,
+            "increment": 0,
+            "maximum": 999
+          },
+          {
+            "type": "RaiseDef",
+            "defense": 150,
+            "increment": 0,
+            "maximum": 999
+          }
+        ]
+      },
+      {
+        "type": "ActivateGuard"
+      }
+    ],
+    "actions": [
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "SlotCondition",
+          "allowed_slots": [
+            3
+          ]
+        },
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "Schedule",
+              "effect": {
+                "type": "AdditionalSuperAttack"
+              }
+            },
+            {
+              "type": "Chance",
+              "chance": 50.0,
+              "outcome1": {
+                "type": "Schedule",
+                "effect": {
+                  "type": "AdditionalSuperAttack"
+                }
+              },
+              "outcome2": null
+            }
+          ]
+        }
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "SlotCondition",
+          "allowed_slots": [
+            1,
+            2
+          ]
+        },
+        "effect": {
+          "type": "Schedule",
+          "effect": {
+            "type": "AdditionalSuperAttack"
+          }
+        }
+      }
+    ],
+    "listeners": [
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "RaiseAtkPost",
+          "atk": 50,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      },
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "RaiseDefPost",
+          "defense": 50,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      }
+    ],
+    "decisions": [],
+    "active_skill": {
+      "type": "ActiveSkill",
+      "condition": {
+        "type": "TurnsFromEntry",
+        "op": ">=",
+        "value": 5
+      },
+      "effects": {
+        "type": "And",
+        "effects": [
+          {
+            "type": "Transform",
+            "new_id": "U-600031"
+          },
+          {
+            "type": "RaiseDomain",
+            "domain_id": "DM-000001"
+          }
+        ]
+      }
+    },
+    "finish_skill": null,
+    "transformation": null,
+    "standby_skill": null
+  },
+  "PA-000006": {
+    "uid": "U-600031",
+    "initialActions": [
+      {
+        "type": "And",
+        "effects": [
+          {
+            "type": "RaiseAtk",
+            "atk": 300,
+            "increment": 0,
+            "maximum": 999
+          },
+          {
+            "type": "RaiseDef",
+            "defense": 300,
+            "increment": 0,
+            "maximum": 999
+          }
+        ]
+      },
+      {
+        "type": "ActivateGuard"
+      },
+      {
+        "type": "Schedule",
+        "effect": {
+          "type": "AdditionalSuperAttack"
+        }
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "DomainCondition",
+          "name": "Extradimensional Space"
+        },
+        "effect": {
+          "type": "RaiseDamageReduction",
+          "amount": 26,
+          "increment": 0,
+          "maximum": 999
+        }
+      }
+    ],
+    "actions": [],
+    "listeners": [
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "Condition",
+          "condition": {
+            "type": "DomainCondition",
+            "name": "Extradimensional Space"
+          },
+          "effect": {
+            "type": "RaiseDamageReduction",
+            "amount": -26,
+            "increment": 0,
+            "maximum": 999
+          }
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      },
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "RaiseAtkPost",
+          "atk": 50,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      },
+      {
+        "type": "With",
+        "event_type": "receiving_attack_when",
+        "effect": {
+          "type": "RaiseDefPost",
+          "defense": 50,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      },
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "RaiseCritical",
+          "amount": 26,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      },
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "RaiseCritical",
+              "amount": 26,
+              "increment": 0,
+              "maximum": 999
+            },
+            {
+              "type": "Schedule",
+              "effect": {
+                "type": "AdditionalSuperAttack"
+              }
+            }
+          ]
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      },
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "Schedule",
+          "effect": {
+            "type": "AdditionalSuperAttack"
+          }
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      }
+    ],
+    "decisions": [],
+    "active_skill": null,
+    "finish_skill": null,
+    "transformation": null,
+    "standby_skill": null
+  },
+  "PA-000007": {
+    "uid": "U-000040",
+    "initialActions": [
+      {
+        "type": "And",
+        "effects": [
+          {
+            "type": "RaiseAtk",
+            "atk": 140,
+            "increment": 0,
+            "maximum": 999
+          },
+          {
+            "type": "RaiseDef",
+            "defense": 140,
+            "increment": 0,
+            "maximum": 999
+          }
+        ]
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "TurnCondition",
+          "op": ">=",
+          "value": 4
+        },
+        "effect": {
+          "type": "Transform",
+          "new_id": "U-600041"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "SlotCondition",
+          "allowed_slots": [
+            3
+          ]
+        },
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "AdditionalSuperAttack"
+            },
+            {
+              "type": "RaiseEvasion",
+              "amount": 70,
+              "increment": 0,
+              "maximum": 999
+            }
+          ]
+        }
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "SlotCondition",
+          "allowed_slots": [
+            1,
+            2
+          ]
+        },
+        "effect": {
+          "type": "Schedule",
+          "effect": {
+            "type": "Additional",
+            "chance": 70
+          }
+        }
+      }
+    ],
+    "listeners": [
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "RaiseDefPost",
+          "defense": 100,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": false,
+        "max_triggers": 1
+      }
+    ],
+    "decisions": [],
+    "active_skill": null,
+    "finish_skill": null,
+    "transformation": null,
+    "standby_skill": null
+  },
+  "PA-000008": {
+    "uid": "U-600041",
+    "initialActions": [
+      {
+        "type": "And",
+        "effects": [
+          {
+            "type": "RaiseAtk",
+            "atk": 150,
+            "increment": 0,
+            "maximum": 999
+          },
+          {
+            "type": "RaiseDef",
+            "defense": 150,
+            "increment": 0,
+            "maximum": 999
+          }
+        ]
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "TurnsFromEntry",
+          "op": "<=",
+          "value": 1
+        },
+        "effect": {
+          "type": "RaiseEvasion",
+          "amount": 100,
+          "increment": 0,
+          "maximum": 999
+        }
+      }
+    ],
+    "actions": [
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "SlotCondition",
+          "allowed_slots": [
+            1,
+            2
+          ]
+        },
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "Schedule",
+              "effect": {
+                "type": "Additional",
+                "chance": 30
+              }
+            },
+            {
+              "type": "Schedule",
+              "effect": {
+                "type": "Additional",
+                "chance": 30
+              }
+            },
+            {
+              "type": "SuperEffective"
+            }
+          ]
+        }
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "SlotCondition",
+          "allowed_slots": [
+            3
+          ]
+        },
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "Schedule",
+              "effect": {
+                "type": "AdditionalSuperAttack"
+              }
+            },
+            {
+              "type": "RaiseEvasion",
+              "amount": 70,
+              "increment": 0,
+              "maximum": 999
+            }
+          ]
+        }
+      }
+    ],
+    "listeners": [
+      {
+        "type": "With",
+        "event_type": "attacks_performed",
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "RaiseAtkPost",
+              "atk": 22,
+              "increment": 0,
+              "maximum": 999
+            },
+            {
+              "type": "RaiseDefPost",
+              "defense": 22,
+              "increment": 0,
+              "maximum": 999
+            }
+          ]
+        },
+        "reset_flag": false,
+        "max_triggers": 4
+      },
+      {
+        "type": "With",
+        "event_type": "when_attacking",
+        "effect": {
+          "type": "RaiseCritical",
+          "amount": 100,
+          "increment": 0,
+          "maximum": 999
+        },
+        "reset_flag": true,
+        "max_triggers": 1
+      }
+    ],
+    "decisions": [],
+    "active_skill": {
+      "type": "ActiveSkill",
+      "condition": {
+        "type": "TurnsFromEntry",
+        "op": ">=",
+        "value": 1
+      },
+      "effects": {
+        "type": "ActiveSkillAttack",
+        "multiplier": "ultimate",
+        "increment": [
+          0,
+          0
+        ],
+        "temporarily": true,
+        "types": null
+      }
+    },
+    "finish_skill": null,
+    "transformation": null,
+    "standby_skill": null
+  },
+  "PA-000009": {
+    "uid": "U-000060",
+    "initialActions": [
+      {
+        "type": "And",
+        "effects": [
+          {
+            "type": "RaiseAtk",
+            "atk": 160,
+            "increment": 0,
+            "maximum": 999
+          },
+          {
+            "type": "RaiseDef",
+            "defense": 130,
+            "increment": 0,
+            "maximum": 999
+          }
+        ]
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "TurnsFromEntry",
+          "op": "<=",
+          "value": 1
+        },
+        "effect": {
+          "type": "RaiseDamageReduction",
+          "amount": 60,
+          "increment": 0,
+          "maximum": 999
+        }
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "AllCondition",
+          "conditions": [
+            {
+              "type": "TurnsFromEntry",
+              "op": ">=",
+              "value": 2
+            },
+            {
+              "type": "TurnsFromEntry",
+              "op": "<=",
+              "value": 4
+            }
+          ]
+        },
+        "effect": {
+          "type": "RaiseDamageReduction",
+          "amount": 50,
+          "increment": 0,
+          "maximum": 999
+        }
+      },
+      {
+        "type": "Condition",
+        "condition": {
+          "type": "TurnsFromEntry",
+          "op": ">=",
+          "value": 5
+        },
+        "effect": {
+          "type": "RaiseDamageReduction",
+          "amount": 40,
+          "increment": 0,
+          "maximum": 999
+        }
+      },
+      {
+        "type": "RaiseDamageReduction",
+        "amount": 20,
+        "increment": 0,
+        "maximum": 999
+      }
+    ],
+    "actions": [],
+    "listeners": [
+      {
+        "type": "With",
+        "event_type": [
+          "attacks_recieved",
+          "attacks_evaded"
+        ],
+        "effect": {
+          "type": "And",
+          "effects": [
+            {
+              "type": "RaiseCritical",
+              "amount": 100,
+              "increment": 0,
+              "maximum": 999
+            },
+            {
+              "type": "ForTurns",
+              "turns": 3,
+              "effect": {
+                "type": "And",
+                "effects": [
+                  {
+                    "type": "RaiseAtk",
+                    "atk": 160,
+                    "increment": 0,
+                    "maximum": 999
+                  },
+                  {
+                    "type": "RaiseDef",
+                    "defense": 130,
+                    "increment": 0,
+                    "maximum": 999
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "reset_flag": false
+      }
+    ],
+    "decisions": [],
+    "active_skill": null,
+    "finish_skill": null,
+    "transformation": null,
+    "standby_skill": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "DM-000001": {
+    "type": "Domain",
+    "name": "Extradimensional Space",
+    "effect": {
+      "type": "And",
+      "effects": [
+        {
+          "type": "Condition",
+          "condition": {
+            "type": "ClassCondition",
+            "alignment": "Extreme"
+          },
+          "effect": {
+            "type": "And",
+            "effects": [
+              {
+                "type": "RaiseAtkDomain",
+                "atk": 10,
+                "increment": 0,
+                "maximum": 999
+              },
+              {
+                "type": "RaiseDefDomain",
+                "defense": 10
+              }
+            ]
+          }
+        },
+        {
+          "type": "Condition",
+          "condition": {
+            "type": "CategoryCondition",
+            "categories": [
+              "CT-000086",
+              "CT-000062"
+            ]
+          },
+          "effect": {
+            "type": "And",
+            "effects": [
+              {
+                "type": "RaiseAtkDomain",
+                "atk": 10,
+                "increment": 0,
+                "maximum": 999
+              },
+              {
+                "type": "RaiseDefDomain",
+                "defense": 10
+              }
+            ]
+          }
+        },
+        {
+          "type": "Condition",
+          "condition": {
+            "type": "ClassCondition",
+            "alignment": "Super"
+          },
+          "effect": {
+            "type": "RaiseDamageReduction",
+            "amount": -10,
+            "increment": 0,
+            "maximum": 999
+          }
+        }
+      ]
+    },
+    "turns": 4
+  }
+}

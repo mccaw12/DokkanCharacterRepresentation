@@ -1,0 +1,293 @@
+{
+    "CT-000001": {
+        "name": "DB Saga"
+    },
+    "CT-000002": {
+        "name": "Saiyan Saga"
+    },
+    "CT-000003": {
+        "name": "Planet Namek Saga"
+    },
+    "CT-000004": {
+        "name": "Androids/Cell Saga"
+    },
+    "CT-000005": {
+        "name": "Majin Buu Saga"
+    },
+    "CT-000006": {
+        "name": "Future Saga"
+    },
+    "CT-000007": {
+        "name": "Universe Survival Saga"
+    },
+    "CT-000008": {
+        "name": "Shadow Dragon Saga"
+    },
+    "CT-000009": {
+        "name": "Pure Saiyans"
+    },
+    "CT-000010": {
+        "name": "Hybrid Saiyans"
+    },
+    "CT-000011": {
+        "name": "Earthlings"
+    },
+    "CT-000012": {
+        "name": "Namekians"
+    },
+    "CT-000013": {
+        "name": "Androids"
+    },
+    "CT-000014": {
+        "name": "Artificial Life Forms"
+    },
+    "CT-000015": {
+        "name": "Goku&#039;s Family"
+    },
+    "CT-000016": {
+        "name": "Vegeta&#039;s Family"
+    },
+    "CT-000017": {
+        "name": "Wicked Bloodline"
+    },
+    "CT-000018": {
+        "name": "Youth"
+    },
+    "CT-000019": {
+        "name": "Peppy Gals"
+    },
+    "CT-000020": {
+        "name": "Super Saiyans"
+    },
+    "CT-000021": {
+        "name": "Super Saiyan 2"
+    },
+    "CT-000022": {
+        "name": "Super Saiyan 3"
+    },
+    "CT-000023": {
+        "name": "Power Beyond Super Saiyan"
+    },
+    "CT-000024": {
+        "name": "Fusion"
+    },
+    "CT-000025": {
+        "name": "Potara"
+    },
+    "CT-000026": {
+        "name": "Fused Fighters"
+    },
+    "CT-000027": {
+        "name": "Giant Form"
+    },
+    "CT-000028": {
+        "name": "Transformation Boost"
+    },
+    "CT-000029": {
+        "name": "Power Absorption"
+    },
+    "CT-000030": {
+        "name": "Kamehameha"
+    },
+    "CT-000031": {
+        "name": "Realm of Gods"
+    },
+    "CT-000032": {
+        "name": "Full Power"
+    },
+    "CT-000033": {
+        "name": "Giant Ape Power"
+    },
+    "CT-000034": {
+        "name": "Majin Power"
+    },
+    "CT-000035": {
+        "name": "Uncontrollable Power"
+    },
+    "CT-000036": {
+        "name": "Powerful Comeback"
+    },
+    "CT-000037": {
+        "name": "Power of Wishes"
+    },
+    "CT-000038": {
+        "name": "Demonic Power"
+    },
+    "CT-000039": {
+        "name": "Miraculous Awakening"
+    },
+    "CT-000040": {
+        "name": "Corroded Body and Mind"
+    },
+    "CT-000041": {
+        "name": "Rapid Growth"
+    },
+    "CT-000042": {
+        "name": "Mastered Evolution"
+    },
+    "CT-000043": {
+        "name": "Time Limit"
+    },
+    "CT-000044": {
+        "name": "Final Trump Card"
+    },
+    "CT-000045": {
+        "name": "Worthy Rivals"
+    },
+    "CT-000046": {
+        "name": "Sworn Enemies"
+    },
+    "CT-000047": {
+        "name": "Joined Forces"
+    },
+    "CT-000048": {
+        "name": "Bond of Parent and Child"
+    },
+    "CT-000049": {
+        "name": "Siblings&#039; Bond"
+    },
+    "CT-000050": {
+        "name": "Bond of Friendship"
+    },
+    "CT-000051": {
+        "name": "Bond of Master and Disciple"
+    },
+    "CT-000052": {
+        "name": "Ginyu Force"
+    },
+    "CT-000053": {
+        "name": "Team Bardock"
+    },
+    "CT-000054": {
+        "name": "Universe 6"
+    },
+    "CT-000055": {
+        "name": "Representatives of Universe 7"
+    },
+    "CT-000056": {
+        "name": "Universe 11"
+    },
+    "CT-000057": {
+        "name": "GT Heroes"
+    },
+    "CT-000058": {
+        "name": "GT Bosses"
+    },
+    "CT-000059": {
+        "name": "Super Heroes"
+    },
+    "CT-000060": {
+        "name": "Super Bosses"
+    },
+    "CT-000061": {
+        "name": "Movie Heroes"
+    },
+    "CT-000062": {
+        "name": "Movie Bosses"
+    },
+    "CT-000063": {
+        "name": "Turtle School"
+    },
+    "CT-000064": {
+        "name": "World Tournament"
+    },
+    "CT-000065": {
+        "name": "Tournament Participants"
+    },
+    "CT-000066": {
+        "name": "Earth-Bred Fighters"
+    },
+    "CT-000067": {
+        "name": "Low-Class Warrior"
+    },
+    "CT-000068": {
+        "name": "Gifted Warriors"
+    },
+    "CT-000069": {
+        "name": "Otherworld Warriors"
+    },
+    "CT-000070": {
+        "name": "Resurrected Warriors"
+    },
+    "CT-000071": {
+        "name": "Space-Traveling Warriors"
+    },
+    "CT-000072": {
+        "name": "Time Travelers"
+    },
+    "CT-000073": {
+        "name": "Dragon Ball Seekers"
+    },
+    "CT-000074": {
+        "name": "Successors"
+    },
+    "CT-000075": {
+        "name": "Storied Figures"
+    },
+    "CT-000076": {
+        "name": "Legendary Existence"
+    },
+    "CT-000077": {
+        "name": "Saviors"
+    },
+    "CT-000078": {
+        "name": "Defenders of Justice"
+    },
+    "CT-000079": {
+        "name": "Earth-Protecting Heroes"
+    },
+    "CT-000080": {
+        "name": "Revenge"
+    },
+    "CT-000081": {
+        "name": "Mission Execution"
+    },
+    "CT-000082": {
+        "name": "Target: Goku"
+    },
+    "CT-000083": {
+        "name": "Terrifying Conquerors"
+    },
+    "CT-000084": {
+        "name": "Inhuman Deeds"
+    },
+    "CT-000085": {
+        "name": "Planetary Destruction"
+    },
+    "CT-000086": {
+        "name": "Exploding Rage"
+    },
+    "CT-000087": {
+        "name": "Connected Hope"
+    },
+    "CT-000088": {
+        "name": "Entrusted Will"
+    },
+    "CT-000089": {
+        "name": "All-Out Struggle"
+    },
+    "CT-000090": {
+        "name": "Battle of Wits"
+    },
+    "CT-000091": {
+        "name": "Accelerated Battle"
+    },
+    "CT-000092": {
+        "name": "Battle of Fate"
+    },
+    "CT-000093": {
+        "name": "Heavenly Events"
+    },
+    "CT-000094": {
+        "name": "Special Pose"
+    },
+    "CT-000095": {
+        "name": "Worldwide Chaos"
+    },
+    "CT-000096": {
+        "name": "Crossover"
+    },
+    "CT-000097": {
+        "name": "Dragon Ball Heroes"
+    }
+}

@@ -1,0 +1,393 @@
+{
+  "SA-000001": {
+    "type": "SuperAttack",
+    "multiplier": "Immense",
+    "increment": [
+      30,
+      30
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Melee"
+  },
+  "SA-000002": {
+    "type": "SuperAttack",
+    "multiplier": "colossal",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Melee"
+  },
+  "SA-000003": {
+    "type": "SuperAttack",
+    "multiplier": "mega-colossal",
+    "increment": [
+      50,
+      30
+    ],
+    "stacking": [
+      false,
+      true
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Other"
+  },
+  "SA-000004": {
+    "type": "SuperAttack",
+    "multiplier": "mega-colossal",
+    "increment": [
+      100,
+      0
+    ],
+    "stacking": [
+      true,
+      false
+    ],
+    "turns": [
+      4,
+      99
+    ],
+    "typing": "Other"
+  },
+  "SA-000005": {
+    "type": "SuperAttack",
+    "multiplier": "colossal",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Unarmed"
+  },
+  "SA-000006": {
+    "type": "SuperAttack",
+    "multiplier": "colossal",
+    "increment": [
+      30,
+      30
+    ],
+    "stacking": [
+      true,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Unarmed"
+  },
+  "SA-000007": {
+    "type": "SuperAttack",
+    "multiplier": "mega-colossal",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      true,
+      true
+    ],
+    "turns": [
+      99,
+      4
+    ],
+    "typing": "Other"
+  },
+  "SA-000008": {
+    "type": "SuperAttack",
+    "multiplier": "colossal",
+    "increment": [
+      30,
+      30
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Ki_Blast"
+  },
+  "SA-000009": {
+    "type": "SuperAttack",
+    "multiplier": "mega-colossal",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Other"
+  },
+  "SA-000010": {
+    "type": "SuperAttack",
+    "multiplier": "mega-colossal",
+    "increment": [
+      30,
+      50
+    ],
+    "stacking": [
+      true,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Other"
+  },
+  "SA-000011": {
+    "type": "SuperAttack",
+    "multiplier": "colossal",
+    "increment": [
+      55,
+      55
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Other"
+  },
+  "SA-000012": {
+    "type": "SuperAttack",
+    "multiplier": "mega-colossal",
+    "increment": [
+      0,
+      50
+    ],
+    "stacking": [
+      false,
+      true
+    ],
+    "turns": [
+      99,
+      3
+    ],
+    "typing": "Other"
+  },
+  "SA-000013": {
+    "type": "SuperAttack",
+    "multiplier": "supreme",
+    "increment": [
+      0,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Unarmed"
+  },
+  "SA-000014": {
+    "type": "SuperAttack",
+    "multiplier": "supreme",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Other"
+  },
+  "SA-000015": {
+    "type": "SuperAttack",
+    "multiplier": "colossal",
+    "increment": [
+      0,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Unarmed"
+  },
+  "SA-000016": {
+    "type": "SuperAttack",
+    "multiplier": "mega-colossal",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Ki_Blast"
+  },
+  "SA-000017": {
+    "type": "SuperAttack",
+    "multiplier": "colossal",
+    "increment": [
+      30,
+      30
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Unarmed"
+  },
+  "SA-000018": {
+    "type": "SuperAttack",
+    "multiplier": "collosal",
+    "increment": [
+      0,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Unarmed"
+  },
+  "SA-000019": {
+    "type": "SuperAttack",
+    "multiplier": "mega_collosal",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Ki_Blast"
+  },
+  "SA-000020": {
+    "type": "SuperAttack",
+    "multiplier": "mega_colossal",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Ki_Blast"
+  },
+  "SA-000021": {
+    "type": "SuperAttack",
+    "multiplier": "mega-colossal",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      false,
+      true
+    ],
+    "turns": [
+      99,
+      4
+    ],
+    "typing": "Other"
+  },
+  "SA-000022": {
+    "type": "SuperAttack",
+    "multiplier": "colossal",
+    "increment": [
+      50,
+      50
+    ],
+    "stacking": [
+      false,
+      false
+    ],
+    "turns": [
+      99,
+      99
+    ],
+    "typing": "Other"
+  },
+  "SA-000023": {
+    "type": "SuperAttack",
+    "multiplier": "mega-colossal",
+    "increment": [
+      0,
+      50
+    ],
+    "stacking": [
+      false,
+      true
+    ],
+    "turns": [
+      0,
+      3
+    ],
+    "typing": "Other"
+  }
+}
