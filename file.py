@@ -48,7 +48,8 @@ def unit_info_generator(name, title, transformation = 0, hp_stats = {"evade": 0,
 def apply_transformation(active_unit):
     incoming = active_unit.info.get("incoming_transformation")
     if incoming is not None:
-        print("ACTIVE UNIT SWITCH")
+        if not active_unit.game.training:
+            print("ACTIVE UNIT SWITCH")
         active_unit.info["incoming_transformation"] = None
         return incoming, True
     return active_unit, False
@@ -56,7 +57,8 @@ def apply_transformation(active_unit):
 def apply_domain(active_unit):
     incoming = active_unit.info["incoming_domain"]
     if incoming is not None:
-        print("DOMAIN RAISED")
+        if not active_unit.game.training:
+            print("DOMAIN RAISED")
         active_unit.info["incoming_domain"] = None
         return  object_from_dict(database.get_domain(incoming)), True
     else:
@@ -73,18 +75,15 @@ def simulated_environment(active_unit,decision_fn = None):
             if domain.get_turns() <= 0:
                 active_unit.info["active_domain"] = None
                 domain = None
-                print("DOMAIN DOWN")
+                if not active_unit.game.training:
+                    print("DOMAIN DOWN")
             else:
                 active_unit.info["active_domain"] = domain.get_name()
                 domain.run(active_unit)
                 domain.reduce_turns(2)
 
-
-
-
-
-
-        print("TURN", x)
+        if not active_unit.game.training:
+            print("TURN", x)
         active_unit.initialize(x)
         if decision_fn is not None:
             decision_fn(active_unit)
@@ -115,7 +114,8 @@ def simulated_environment(active_unit,decision_fn = None):
         active_unit.receive_damage(800000,"normal_attack")
         active_unit.receive_damage(1800000,"super_attack","ki_blast")
         active_unit.reset()
-        print()
+        if not active_unit.game.training:
+            print()
         x += 2
 
 def percentage_to_decimal(p: float) -> float:
@@ -251,7 +251,8 @@ class Unit:
         d1 = deepcopy(damage)
         self.accumulated_damage += damage
         self.game.receive_damage(d1)
-        print(damage)
+        if not self.game.training:
+            print(damage)
 
 
     def set_activation_turn(self, turn):
@@ -263,6 +264,7 @@ class Unit:
             f"start_passive = {self.start_passive}\n"
             f"end_passive = {self.end_passive}\n"
             f"links = {self.links}\n"
+            f"slot = {self.info["slot"]}\n"
             f"domain_boost = {self.domain_boost}\n"
             f"stack_tracker = {self.stack_tracker}\n"
             f"temp_tracker  = {self.temp_tracker}\n"
@@ -423,7 +425,8 @@ class Unit:
 
     def hp_add(self):
         if self.info["hp_additional_proc"] > 0:
-            print("HIDDEN POTENTIAL ADDITIONAL")
+            if not self.game.training:
+                print("HIDDEN POTENTIAL ADDITIONAL")
             rolls = self.info["hp_additional_proc"]
             flag = False
             for x in range(rolls):
@@ -445,7 +448,8 @@ class Unit:
             l2 = self.check_listeners(EventType(f"{super_type}_when"))
 
         if self.info["nullification"]:
-            print("NULLIFIED")
+            if not self.game.training:
+                print("NULLIFIED")
             self.info["nullification"] = False
             damage_dealt = 0
         else:
@@ -479,17 +483,20 @@ class Unit:
         # 7) Evasion check — if evaded, return 0 immediately
         if evade:
             self.increment("attacks_evaded")
-            print("dodged", damage_type)
+            if not self.game.training:
+                print("dodged", damage_type)
             return 0
 
         # 8) If damage is non-positive, return fallback random 0..99 (preserves old logic)
         if final_damage_float <= 0:
             self.increment("attacks_received")
-            print("Double Digits", damage_type)
+            if not self.game.training:
+                print("Double Digits", damage_type)
             return math.floor(random.random() * 100)
         else:
             self.increment("attacks_received")
-            print("Attack Received ", damage_type, str(math.floor(final_damage_float)))
+            if not self.game.training:
+                print("Attack Received ", damage_type, str(math.floor(final_damage_float)))
             return math.floor(final_damage_float)  # 1) Random variance (small multiplier)
 
     def reset(self):
@@ -713,6 +720,11 @@ class Unit:
         else:
             return False
 
+    def clone(self):
+        new = object.__new__(Unit)        # allocate without init
+        new.__dict__ = self.__dict__.copy()  # shallow copy of attributes
+        return new
+
 def additional_logic(unit):
     if unit.get_name() == "Super Saiyan Gogeta":
         unit.info["active_skill"] = True
@@ -763,18 +775,8 @@ def reserve_spaces(info_lists: list):
     return uid,other_uids
 
 
-#info = unit_info_generator("Golden Frieza","Despotic Punishment",0,{"evade":20,"additional":7,"crit":5},False)
-#unit = Unit(info)
-#unit.super_attack = SuperAttack("supreme",(50,50),(False,False),type="other")
-#unit.add_basic(And(RaiseAtk(160),RaiseDef(130)))
-#unit.add_listener(With(["attacks_recieved","attacks_evaded"],And(RaiseCritical(100),ForTurns(3,And(RaiseAtk(160),RaiseDef(130))))))
-#unit.add_basic(Condition(TurnsFromEntry("<=",1),RaiseDamageReduction(60)))
-#b = AllCondition(TurnsFromEntry(">=",2),TurnsFromEntry("<=",4),)
-#unit.add_basic(Condition(b,RaiseDamageReduction(50)))
-#b = TurnsFromEntry(">=",5)
-#unit.add_basic(Condition(b,RaiseDamageReduction(40)))
-#unit.add_basic(RaiseDamageReduction(20))
-#database.add_unit_to_db(unit)
+
+
 
 
 
