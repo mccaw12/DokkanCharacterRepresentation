@@ -506,6 +506,7 @@ class Actions(Enum):
     MOVE_SLOT1 = 1
     MOVE_SLOT2 = 2
     MOVE_SLOT3 = 3
+    DONE = "done"
 
     
 class Alert(Enum):

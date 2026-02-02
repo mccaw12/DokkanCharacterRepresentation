@@ -529,8 +529,8 @@ class SuperAttack:
             increase_temp(character, self.increment_def, "defense")
 
 
-
-        print("SUPER ATTACK: ",end="")
+        if not character.game.training:
+            print("SUPER ATTACK: ",end="")
         character.notify_listeners(EventType("when_attacking"))
         character.notify_listeners(EventType("when_super_attacking"))
         character.record_damage(crit(character, super_attack_calc(character, self.multiplier)))
@@ -610,8 +610,8 @@ class ActiveSkillAttack:
         character.roll_add()
         increase_temp(character, self.increment, "atk")
         increase_temp(character, self.increment_def, "defense")
-
-        print("ACTIVE SKILL LAUNCHED")
+        if not character.game.training:
+            print("ACTIVE SKILL LAUNCHED")
 
         character.notify_listeners(EventType("when_attacking"))
         character.notify_listeners(EventType("when_super_attacking"))
@@ -696,8 +696,8 @@ class CounterAttack:
         if not self.stacking:
             increase_temp(character, self.increment, "atk")
             increase_temp(character, self.increment_def, "defense")
-
-        print("COUNTER ATTACK ",end="")
+        if not character.game.training:
+            print("COUNTER ATTACK ",end="")
         character.notify_listeners(EventType("when_attacking"))
         character.record_damage(crit(character, counter_calc(character, self.multiplier)))
         character.modify_defense(defense_calc(character))
@@ -736,7 +736,8 @@ class StandbyAttack:
     def run(self, character):
         character.notify_listeners(EventType("when_attacking"))
         character.notify_listeners(EventType("when_super_attacking"))
-        print("STANDBY ATTACK: ", end = "")
+        if not character.game.training:
+            print("STANDBY ATTACK: ", end = "")
 
         character.roll_add()
         character.record_damage(crit(character, standby_calc(character,self.multiplier, self.raiser)))
@@ -773,7 +774,8 @@ class NormalAttack:
     def run(self, character):
 
         character.notify_listeners(EventType("when_attacking"))
-        print("NORMAL ATTACK: ", end="")
+        if not character.game.training:
+            print("NORMAL ATTACK: ", end="")
         character.record_damage(crit(character, normal_attack_calc(character)))
         character.increment("attacks_performed")
         character.roll_add()
@@ -1276,8 +1278,9 @@ class Transform:
             unit.stats["turns_in_battle"] = character.stats["turns_in_battle"]
             unit.sot_stats = character.sot_stats
             unit.set_activation_turn(character.turn)
-            unit.info["slot"] = 2
-            print("Transformed into Unit: ", unit.name + " | " + unit.title)
+            unit.info["slot"] = character.info["slot"]
+            if not character.game.training:
+                print("Transformed into Unit: ", unit.name + " | " + unit.title)
             return  character.game.listener({"type":Alert.TRANSFORMATION,
                                              "payload":unit,
                                              "sender":character})
@@ -1357,7 +1360,8 @@ class StandBy:
             unit.slot = 1
             unit.add_basic(Condition(TurnCondition(">=", self.finish_turn), self))
             unit.set_previous_character(character)
-            print("Transformed into Unit: ", unit.name + " | " + unit.title)
+            if not character.game.training:
+                print("Transformed into Unit: ", unit.name + " | " + unit.title)
             return unit
         elif self.finish_turn is not None and self.activated and character.turn >= self.finish_turn:
             unit = self.previous_character
@@ -1369,7 +1373,8 @@ class StandBy:
             self.previous_character.sot_stats = character.sot_stats
             self.previous_character.set_activation_turn(character.turn)
             self.previous_character.slot = 2
-            print("Reverted to Unit: ", unit.name + " | " + unit.title)
+            if not character.game.training:
+                print("Reverted to Unit: ", unit.name + " | " + unit.title)
             self.finish_turn = None
             return self.previous_character
         else:
@@ -1393,7 +1398,8 @@ class EarlyRevert:
         pass
 
     def run(self, character):
-        print("REVERTED")
+        if not character.game.training:
+            print("REVERTED")
         return character.early_revert()
 
 
@@ -1592,7 +1598,8 @@ class Domain:
         self.turns = turns
     
     def run(self, character):
-        print("DOMAIN RAISED:",self.name)
+        if not character.game.training:
+            print("DOMAIN RAISED:",self.name)
         self.effect.run(character)
     
     def to_dict(self):
@@ -1888,7 +1895,8 @@ def crit(character, damage):
     proc1 = random.random() <= crit1
     proc2 = random.random() <= crit2
     if proc1 or proc2:
-        print("CRITICAL ",end = "")
+        if not character.game.training:
+            print("CRITICAL ",end = "")
         return 1.9 * damage
     else:
         return super_effective(character, damage)
@@ -1896,7 +1904,8 @@ def crit(character, damage):
 
 def super_effective(character, damage):
     if character.info["super_effective"]:
-        print("SUPER EFFECTIVE ", end="")
+        if not character.game.training:
+            print("SUPER EFFECTIVE ", end="")
         return 1.5 * damage
     else:
         return damage
