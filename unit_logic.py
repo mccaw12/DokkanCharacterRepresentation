@@ -17,6 +17,7 @@ class TurnCondition:
     def __init__(self, op_symbol, value):
         self.op_symbol = op_symbol  # store the symbol (serializable)
         self.value = value
+        #test comment
 
     def __call__(self, character):
         op = self.OPS[self.op_symbol]  # resolve operator at runtime
