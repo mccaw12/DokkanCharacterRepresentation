@@ -314,6 +314,11 @@ class Simulation:
                 break
 
 
+    def simulate_atk_collect_stats(self):
+        raise NotImplementedError
+
+
+
 
 
 
@@ -420,7 +425,6 @@ class Enemy:
         self.temp_tracker = [0,0]
         return [slot1,slot2,slot3,slot4],map(len,[slot1,slot2,slot3,slot4])
 
-e = ""
 
 #e = Enemy(unit_info_generator("Super Saiyan Gogeta","Scattered Reflection of Overflowing Fighting Spirit"),
 #    {"hp": 50000000,"attack":770000,
@@ -435,54 +439,56 @@ e = ""
 #           "type":"Other"}
 #          )
 
-import time
-
-agent = Agent()
 
 
-# Linear exploration settings
-epsilon_start = 0.95
-epsilon_final = 0.2
-num_episodes = 200_000
-training = True
-agent.epsilon = epsilon_start
 
-# Precompute decay per episode
-epsilon_decay_per_episode = (epsilon_start - epsilon_final) / num_episodes
+def train():
+    import time
+    agent = Agent()
+    global e
+    # Linear exploration settings
+    epsilon_start = 0.95
+    epsilon_final = 0.2
+    num_episodes = 200_000
+    training = True
+    agent.epsilon = epsilon_start
 
-start = time.perf_counter()
+    # Precompute decay per episode
+    epsilon_decay_per_episode = (epsilon_start - epsilon_final) / num_episodes
 
-unit_data = object_from_dict(database.get_unit("U-000040"))
+    start = time.perf_counter()
 
-for i in range(1, num_episodes + 1):
-    unit = copy.deepcopy(unit_data)
-    s = Simulation([unit], e, agent)
-    s.training = training
-    s.simulate_single_char()
+    unit_data = object_from_dict(database.get_unit("U-000040"))
 
-    # Linear decay epsilon
-    agent.epsilon = max(epsilon_final, agent.epsilon - epsilon_decay_per_episode)
+    for i in range(1, num_episodes + 1):
+        unit = copy.deepcopy(unit_data)
+        s = Simulation([unit], e, agent)
+        s.training = training
+        s.simulate_single_char()
 
-    if i % 10_000 == 0:
-        print("save_checkpoint")
-        agent.save_policy()
+        # Linear decay epsilon
+        agent.epsilon = max(epsilon_final, agent.epsilon - epsilon_decay_per_episode)
 
-    if i % 2_000 == 0:
-        elapsed = time.perf_counter() - start
-        avg = elapsed / i
-        eta = avg * (num_episodes - i)
+        if i % 10_000 == 0:
+            print("save_checkpoint")
+            agent.save_policy()
 
-        elapsed_str = seconds_to_denominations(elapsed)
-        eta_str = seconds_to_denominations(eta)
-        print(
-            f"Ep {i}/{num_episodes} | "
-            f"Elapsed: {elapsed_str} | "
-            f"ETA: {eta_str} | "
-            f"Epsilon: {agent.epsilon:.5f}"
-        )
+        if i % 2_000 == 0:
+            elapsed = time.perf_counter() - start
+            avg = elapsed / i
+            eta = avg * (num_episodes - i)
+
+            elapsed_str = seconds_to_denominations(elapsed)
+            eta_str = seconds_to_denominations(eta)
+            print(
+                f"Ep {i}/{num_episodes} | "
+                f"Elapsed: {elapsed_str} | "
+                f"ETA: {eta_str} | "
+                f"Epsilon: {agent.epsilon:.5f}"
+            )
 
 
-agent.save_policy()
+    agent.save_policy()
 
 
 

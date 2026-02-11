@@ -1,0 +1,280 @@
+{
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": true, \"turn\": 11}": {
+    "done": 896.379137724279,
+    "3": 1143.6717517027269,
+    "active_skill": 1060.4866784821377,
+    "1": 940.764643251982
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": false, \"turn\": 11}": {
+    "2": 411.4357166770582,
+    "1": 417.7786085984393,
+    "done": 243.8005323616496,
+    "active_skill": 419.20939525396585
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": true, \"turn\": 9}": {
+    "done": 1362.0618969202383,
+    "2": 1286.922118642958,
+    "1": 1630.1398022829474,
+    "active_skill": 1584.1311160368184
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": true, \"turn\": 9}": {
+    "3": 734.4311015062511,
+    "active_skill": 924.104644529121,
+    "1": 1179.2790020131213,
+    "done": 996.4914004789568
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": false, \"turn\": 9}": {
+    "2": 611.5798995617231,
+    "3": 606.6811337808899,
+    "active_skill": 611.3076880844941,
+    "done": 635.2363949084628
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": true, \"turn\": 7}": {
+    "done": 1435.8027514854239,
+    "active_skill": 1396.9260321490997,
+    "3": 1436.4368419493169,
+    "2": 1437.691682040408
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": true, \"turn\": 7}": {
+    "1": 918.9421179729535,
+    "active_skill": 957.2793544799466,
+    "2": 891.4191386891112,
+    "done": 917.7761341105553
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": true, \"turn\": 7}": {
+    "3": 1423.2515541870584,
+    "active_skill": 1488.1440986038454,
+    "done": 1485.1377179932706,
+    "1": 1486.933082280188
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": false, \"turn\": 7}": {
+    "2": 766.7068085430541,
+    "active_skill": 813.7796588024621,
+    "done": 825.1265850150833,
+    "1": 736.704067068402
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": true, \"turn\": 5}": {
+    "done": 939.0099602717302,
+    "2": 862.34334816549,
+    "1": 863.9558103842185
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": true, \"turn\": 5}": {
+    "3": 818.8409518384813,
+    "done": 950.6278595034678,
+    "2": 810.1441328735949
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": false, \"turn\": 5}": {
+    "1": 882.3809251602596,
+    "3": 883.9145084577564,
+    "done": 993.2474094538213
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 2, \"swapped\": true, \"turn\": 3}": {
+    "done": 977.4041849173452,
+    "1": 876.5112878570528,
+    "3": 812.9887959525507
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 1, \"swapped\": true, \"turn\": 3}": {
+    "2": 804.8485679565342,
+    "3": 816.6635975213518,
+    "done": 996.5182551389722
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 2, \"swapped\": false, \"turn\": 3}": {
+    "1": 906.6285752562317,
+    "3": 868.202453703499,
+    "done": 975.4237173464913
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 2, \"swapped\": false, \"turn\": 1}": {
+    "done": 955.9168278577783,
+    "3": 894.4014561945745,
+    "1": 865.8151291572112
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": true, \"turn\": 11}": {
+    "done": 1584.0806737165585,
+    "1": 1622.3910705664189,
+    "3": 1065.9199251164052
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": true, \"turn\": 11}": {
+    "2": 573.1166219678429,
+    "1": 948.7109528036948,
+    "done": 838.6146665830818
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": false, \"turn\": 11}": {
+    "3": 115.57662507025935,
+    "done": 258.7674431764036,
+    "2": 188.33889193303474
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": false, \"turn\": 9}": {
+    "done": 473.7739839562178,
+    "3": 311.5023992069767,
+    "2": 355.71692362178936
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": true, \"turn\": 7}": {
+    "done": 1244.31219958358,
+    "3": 931.7085467846966,
+    "2": 908.0244101388076
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": true, \"turn\": 7}": {
+    "1": 1583.9716006162826,
+    "done": 1740.585326181696,
+    "2": 1757.3388278632503
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": false, \"turn\": 7}": {
+    "3": 803.1091158656078,
+    "1": 1021.2712895563725,
+    "done": 910.1868552670729
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": false, \"turn\": 7}": {
+    "2": 780.7534034261386,
+    "done": 823.0042620676361,
+    "active_skill": 784.195413943019,
+    "3": 878.9761839973801
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": false, \"turn\": 5}": {
+    "1": 874.0487659323854,
+    "2": 932.6974838144894,
+    "done": 909.1009319904941
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 3, \"swapped\": true, \"turn\": 3}": {
+    "done": 916.2315513020728,
+    "2": 829.837505288788,
+    "1": 821.6392405969524
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 2, \"swapped\": true, \"turn\": 1}": {
+    "done": 970.4405467771749,
+    "3": 835.6058533730737,
+    "1": 858.5873237291314
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 3, \"swapped\": true, \"turn\": 1}": {
+    "2": 825.189164342043,
+    "done": 952.0343941535862,
+    "1": 811.8733938650905
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": false, \"turn\": 11}": {
+    "2": 256.17877010537273,
+    "1": 211.44186401719188,
+    "done": 280.1109313236048
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": true, \"turn\": 9}": {
+    "done": 1658.4160489045246,
+    "2": 1717.818635542885,
+    "1": 1063.0245063128807
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": false, \"turn\": 7}": {
+    "done": 961.5555982000985,
+    "2": 987.290824520739,
+    "3": 942.6723065369042
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": false, \"turn\": 7}": {
+    "1": 734.9132937238633,
+    "3": 877.591805781292,
+    "done": 819.1632422152084,
+    "active_skill": 814.290646844926
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": true, \"turn\": 5}": {
+    "done": 1013.63923224077,
+    "1": 837.1241860771812,
+    "3": 839.4034343548237
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": true, \"turn\": 11}": {
+    "done": 1563.7434459973038,
+    "3": 896.9131770656825,
+    "2": 1643.2479780122535
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": false, \"turn\": 11}": {
+    "1": 285.9669856386631,
+    "done": 316.0050202558563,
+    "3": 268.905425955035
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": false, \"turn\": 9}": {
+    "done": 486.8318698114443,
+    "1": 466.6954544311631,
+    "3": 468.20891858485163
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": true, \"turn\": 7}": {
+    "done": 1731.396841424964,
+    "3": 1776.953157807792,
+    "1": 1493.4549462905436
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": false, \"turn\": 7}": {
+    "1": 1035.7582820058851,
+    "2": 855.5216721049949,
+    "done": 958.7134429882988
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": false, \"turn\": 5}": {
+    "3": 891.3512144020153,
+    "2": 889.7008662251468,
+    "done": 988.1407008164304
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 3, \"swapped\": false, \"turn\": 3}": {
+    "1": 918.2828691464236,
+    "2": 922.1063634863384,
+    "done": 946.7987464807196
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 1, \"swapped\": true, \"turn\": 1}": {
+    "3": 782.1080257481808,
+    "done": 930.7208898218511,
+    "2": 819.639713205748
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": true, \"turn\": 9}": {
+    "done": 1043.6155410338608,
+    "2": 1089.569358052776,
+    "3": 748.2439779618044
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": true, \"turn\": 9}": {
+    "2": 1386.0295946375925,
+    "done": 1459.9028831572198,
+    "active_skill": 1486.2219065741722,
+    "3": 1551.235320811559
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": true, \"turn\": 9}": {
+    "3": 1686.2014024156329,
+    "1": 1081.8433268568594,
+    "done": 1682.2376503080814
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": false, \"turn\": 9}": {
+    "active_skill": 619.8717356470211,
+    "1": 606.2925945526898,
+    "3": 567.9779848117415,
+    "done": 630.4661511126335
+  },
+  "{\"active\": false, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": false, \"turn\": 9}": {
+    "1": 460.31850021445365,
+    "done": 521.7647169828186,
+    "2": 464.98541349218567
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": false, \"turn\": 9}": {
+    "active_skill": 618.3950965476809,
+    "done": 608.2512737413891,
+    "2": 587.8218687754858,
+    "1": 570.2368508034093
+  },
+  "{\"active\": null, \"name\": \"Gogeta\", \"slot\": 1, \"swapped\": false, \"turn\": 3}": {
+    "2": 915.8145268029784,
+    "3": 854.5571891862855,
+    "done": 946.4610513342609
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": true, \"turn\": 11}": {
+    "done": 666.8677799127554,
+    "2": 673.4075986322459,
+    "active_skill": 660.1696601423766,
+    "3": 684.5496461913564
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 3, \"swapped\": true, \"turn\": 11}": {
+    "1": 1012.4429224859965,
+    "done": 924.6948064645748,
+    "active_skill": 1080.4891383080515,
+    "2": 1159.0695483335617
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 1, \"swapped\": false, \"turn\": 11}": {
+    "2": 414.41056759786625,
+    "3": 402.13737208603976,
+    "done": 247.41943919368893,
+    "active_skill": 431.0652969068192
+  },
+  "{\"active\": true, \"name\": \"Super Saiyan God SS Gogeta\", \"slot\": 2, \"swapped\": false, \"turn\": 11}": {
+    "done": 248.94507221796022,
+    "1": 415.63538282036205,
+    "3": 406.6243810888757,
+    "active_skill": 429.94350877924484
+  }
+}
